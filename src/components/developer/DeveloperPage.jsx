@@ -102,7 +102,7 @@ const DeveloperPage=()=>{
               </div>
 
                <div className={DeveloperPageSt.textcareerskill}>
-              <p>Buildy Build build</p>
+              <p>Frontend</p>
               </div>
 
             </div>
@@ -116,7 +116,7 @@ const DeveloperPage=()=>{
               </div>
 
               <div className={DeveloperPageSt.textcareerskill}>
-              <p>Buildy Build Back</p>
+              <p>Backend</p>
               </div>
 
             </div>
@@ -131,7 +131,7 @@ const DeveloperPage=()=>{
               </div>
 
               <div className={DeveloperPageSt.textcareerskill}>
-              <p>Buildy Build Back</p>
+              <p>Technical Support</p>
               </div>
 
             </div>

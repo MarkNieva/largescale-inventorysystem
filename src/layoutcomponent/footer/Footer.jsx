@@ -56,6 +56,7 @@ const { setheaderforInfoSubtext } = useContext(MyContext);
             case "privacy":
             setheaderforInfoHeadtext("Privacy Policy")
             setheaderforInfoSubtext("Developer information and Achievements")
+            navigator("/privacy")
             break
 
             case "termservice":
